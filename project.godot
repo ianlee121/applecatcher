@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="AppleCatcher"
+run/main_scene="uid://bngd8w7d54t3u"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
